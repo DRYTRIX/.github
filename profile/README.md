@@ -1,201 +1,61 @@
-# DryTrix
+<p align="center">
+  <a href="https://drytrix.com/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=org-profile">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://drytrix.com/assets/images/drytrix-logo-dark.svg?v=2">
+      <img src="https://drytrix.com/assets/images/drytrix-logo.svg?v=2" alt="DryTrix" height="56">
+    </picture>
+  </a>
+</p>
 
-**DryTrix** is a small lab of practical, open-source tools: apps you can self-host, run locally, and ship fast.  
-Focus areas: **productivity**, **maker tools**, and **data-driven utilities**—built with developer ergonomics and real users in mind.
+<p align="center">
+  <b>Software you own, running on your own server.</b><br>
+  Free, open-source tools for small teams and makers, made in Belgium.
+</p>
 
-> Want to collaborate, request a feature, or report a bug? Open an issue or start a discussion.
-
----
-
-## ✨ Projects
-
-### 1) TimeTracker
-A self-hostable time tracking app for individuals and small teams.
-
-- Website: https://timetracker.drytrix.com  
-- Source: https://github.com/DRYTRIX/TimeTracker  
-- Container: `ghcr.io/drytrix/timetracker`
-
-**Typical use cases**
-- Track work time per project/client
-- Lightweight reporting and exports
-- Simple self-hosting for privacy (no SaaS lock-in)
+<p align="center">
+  <a href="https://drytrix.com/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=org-profile">drytrix.com</a> ·
+  <a href="https://buymeacoffee.com/drytrix">Buy me a coffee</a>
+</p>
 
 ---
 
-### 2) PatternSoft
-A digital pattern design tool focused on sewing pattern creation/editing.
+## Products
 
-- Website: https://patternsoft.drytrix.com
+| | What it does | Links |
+|---|---|---|
+| **TimeTracker** | Self-hosted time tracking and invoicing for freelancers and teams: timers, projects, PDF and Peppol e-invoicing. | [Website](https://timetracker.drytrix.com/) · [Source](https://github.com/DRYTRIX/TimeTracker) |
+| **Seam(De)Stress** | Order management for seamstresses and alterations shops: clients, garments, workload planning, client portal, invoicing. | [Website](https://seam-de-stress.drytrix.com/) · [Source](https://github.com/DRYTRIX/Seam-De-Stress) |
+| **PatternSoft** | Sewing pattern CAD: draft garments to your measurements, grade sizes, check the fit in 3D and print at home. Windows, macOS and Linux. | [Website](https://patternsoft.drytrix.com/) · [Source](https://github.com/DRYTRIX/PatternSoft) |
+| **CatMap** | A free, anonymous world map of cat sightings. Drop a pin with a photo, no account needed. | [Website](https://catmap.drytrix.com/) · [Source](https://github.com/DRYTRIX/CatMap) |
+| **Home Assistant integrations** | Jullix energy systems, Antwerp waste containers and Smappee, with install guides in English, Dutch and French. | [Website](https://homeassistant.drytrix.com/) · [Jullix](https://github.com/DRYTRIX/Home-Assistant-Jullix) · [Afvalcontainer Antwerpen](https://github.com/DRYTRIX/ha-afvalcontainer-antwerpen) · [Smappee](https://github.com/DRYTRIX/HomeAssistant_Smappee) |
 
-**Goal**
-- Make pattern drafting and editing approachable and affordable
-- Keep it open-source and feedback-driven (built together with real sewing workflows)
+Need something of your own? DryTrix also does [custom development](https://drytrix.com/#services).
 
----
+## How the projects are built
 
-### 3) RideSafe
-A bike road quality app with an approval flow for adding roads.
+- **Open source first**: transparent, forkable, hackable.
+- **Self-host friendly**: Docker where it fits, sensible defaults, little to maintain.
+- **Built to be used**: tools for real workflows, shaped by the people who use them.
 
-- Website: https://ridesafe.drytrix.com
+## Contributing
 
-**Goal**
-- Help cyclists discover better routes based on road quality signals
-- Community-driven contributions with moderation/approval
+Contributions are welcome in every project. Open an issue that describes the problem or the
+use case first; then send a focused pull request, with screenshots for UI changes and tests
+where you can. Each repository's README explains how to set it up.
 
----
+When you report a bug, include the project and version, the steps to reproduce, what you
+expected and what happened, and your environment (OS, browser, Docker version).
 
-## 🧭 Philosophy
+## Security
 
-DryTrix projects aim to be:
+Found a security issue? Please don't open a public issue. Follow the repository's security
+policy, or use its **Security → Report a vulnerability** form where that is enabled (otherwise the
+[contact form on drytrix.com](https://drytrix.com/#contact)), so it can
+be fixed before it is disclosed.
 
-- **Open-source first** (transparent, forkable, hackable)
-- **Self-host friendly** (Docker where possible, minimal ops pain)
-- **Opinionated but pragmatic** (defaults that make sense, configurable when needed)
-- **Built for usefulness** (not demos—tools meant to be used)
+## Support
 
----
+Use GitHub Issues for bugs and Discussions (where enabled) for ideas and questions. If the
+tools save you time, you can [buy me a coffee](https://buymeacoffee.com/drytrix).
 
-## 🧰 Tech Stack
-
-This varies per repo, but you’ll commonly see:
-
-- Docker / Docker Compose
-- Modern web stacks (frontend + backend)
-- CI/CD via GitHub Actions (in most repos)
-- Sensible defaults + reproducible builds
-
-Check each project’s README for the exact stack and setup instructions.
-
----
-
-## 🚀 Quick Start
-
-DryTrix is an org with multiple projects. To get started:
-
-1. Pick a project from the list above.
-2. Open the project repository (if public).
-3. Follow the project’s README for installation and configuration.
-
-### Running via Docker (typical pattern)
-
-Many DryTrix projects support a standard Docker workflow:
-
-- Pull image (if available on GHCR)
-- Configure environment variables
-- Run with Docker Compose
-- Access via local URL / reverse proxy
-
-> **Tip:** If you run multiple DryTrix apps, put them behind a reverse proxy (Caddy / Traefik / Nginx) and give each app its own subdomain.
-
----
-
-## 📦 Releases & Versioning
-
-- Projects typically follow **SemVer** (where applicable).
-- Releases and containers (if provided) are published per-project.
-- Changelogs live in each repository.
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome across all DryTrix projects.
-
-### How to contribute
-1. **Open an issue** describing the bug/feature.
-2. If it’s a feature: explain the **use case** and expected behavior.
-3. Submit a PR:
-   - Keep changes focused
-   - Include screenshots for UI changes
-   - Include tests where feasible
-
-### Good first contributions
-- Improve docs (setup steps, troubleshooting, screenshots)
-- UI/UX polish (spacing, accessibility, mobile behavior)
-- Export/import features
-- Performance improvements and profiling notes
-
----
-
-## 🐛 Bug Reports
-
-When reporting a bug, include:
-
-- Project name (TimeTracker / PatternSoft / RideSafe)
-- Steps to reproduce
-- Expected vs actual result
-- Screenshots / screen recordings (if UI)
-- Logs (backend + browser console)
-- Environment:
-  - OS
-  - Browser
-  - Docker version (if used)
-  - Commit hash / release version
-
----
-
-## 💡 Feature Requests
-
-Feature requests are best when they include:
-
-- The **problem** you’re trying to solve
-- The **workflow** (what you do today, what you want instead)
-- Any references (screenshots, competing tools, examples)
-- Priority (nice-to-have vs must-have)
-
----
-
-## 🔐 Security
-
-If you discover a security issue:
-
-- Please **do not** open a public issue immediately.
-- Use the repository’s security policy if available, or open a private report if the platform supports it.
-
----
-
-## 🌍 Community & Support
-
-- Use GitHub Issues for bugs and actionable tasks
-- Use GitHub Discussions (if enabled) for ideas, feedback, and questions
-
----
-
-## 📄 License
-
-Each project defines its license in its own repository.  
-Check the `LICENSE` file in the relevant project for details.
-
----
-
-## 🔗 Links
-
-- DryTrix websites:
-  - TimeTracker: https://timetracker.drytrix.com
-  - PatternSoft: https://patternsoft.drytrix.com
-  - RideSafe: https://ridesafe.drytrix.com
-
-- GitHub:
-  - https://github.com/DRYTRIX
-
----
-
-## 🗺️ Roadmap (High-level)
-
-DryTrix evolves through real usage and community feedback. Typical roadmap themes:
-
-- Better onboarding (demo data, guided setup, clearer docs)
-- Export/reporting improvements
-- UI/UX modernization (accessibility, responsiveness, keyboard workflows)
-- Self-hosting improvements (compose templates, reverse-proxy examples)
-- Performance and stability
-
-If you want to help steer direction, open a discussion with:
-- what you’re building,
-- how you’d use the tool,
-- and what’s currently missing.
-
----
-
-**Made with pragmatism. Built for real workflows.**
+Each project's license is in its own repository.
